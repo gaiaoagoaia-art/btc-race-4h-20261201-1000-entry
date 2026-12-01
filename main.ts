@@ -29,7 +29,7 @@ const PACE_BARS_PER_TRADE = 10; // target pace: one trade every ten bars
 const FLOOR_TIER0_BPS = 6000; // keep at least 60% of equity invested
 const FLOOR_TIER1_BPS = 5500;
 const FLOOR_TIER2_BPS = 5000;
-const DD_GUARD_BPS = 9400; // flatten below 94% of peak equity
+const DD_GUARD_BPS = 9400n; // flatten below 94% of peak equity
 const PAUSE_BARS = 60;
 
 // qty of the symbol worth at least $100 at `price` (price_scale 5,
